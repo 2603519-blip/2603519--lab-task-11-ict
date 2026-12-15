@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberSafe | Cyber Safety Awareness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Cyber<span>Safe</span></div>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#tips">Safety Tips</a>
+                <a href="#quiz">Quiz</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <button id="themeButton" class="theme-button">☀ Light Mode</button>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="tagline">YOUR DIGITAL SAFETY MATTERS</p>
+
+            <h1>Stay Safe in the<br>
+                <span>Digital World</span>
+            </h1>
+
+            <p class="hero-text">
+                Learn how to protect your personal information,
+                avoid online scams and build safer internet habits.
+            </p>
+
+            <a href="#tips" class="main-button">Explore Safety Tips →</a>
+        </div>
+
+        <div class="hero-card">
+            <div class="shield">🛡️</div>
+            <h2>Think Before You Click</h2>
+            <p>Stay alert. Stay protected. Stay cyber safe.</p>
+            <div class="security-status">● Security Awareness</div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <p class="section-label">ABOUT CYBER SAFETY</p>
+        <h2>What is Cyber Security?</h2>
+
+        <p class="section-description">
+            Cyber security is the practice of protecting computers,
+            networks, accounts and personal information from digital
+            threats. It helps us use the internet safely and responsibly.
+        </p>
+
+        <div class="cards">
+            <div class="card">
+                <div class="card-icon">🔐</div>
+                <h3>Protect Your Data</h3>
+                <p>Keep your passwords, personal information and private files secure.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🎣</div>
+                <h3>Avoid Phishing</h3>
+                <p>Identify suspicious messages, fake websites and misleading links.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🌐</div>
+                <h3>Browse Safely</h3>
+                <p>Use trusted websites and stay careful while browsing online.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="tips" class="section tips-section">
+        <p class="section-label">STAY PROTECTED</p>
+        <h2>Essential Cyber Safety Tips</h2>
+        <p class="section-description">
+            Follow these simple habits to improve your online security.
+        </p>
+
+        <div class="tips-list">
+            <div class="tip">
+                <span class="tip-number">01</span>
+                <div>
+                    <h3>Use Strong Passwords</h3>
+                    <p>Use long, unique passwords for different accounts.
+                    A password manager can help you manage them.</p>
+                </div>
+            </div>
+
+            <div class="tip">
+                <span class="tip-number">02</span>
+                <div>
+                    <h3>Enable Two-Factor Authentication</h3>
+                    <p>Add another verification step to protect your
+                    accounts if your password is compromised.</p>
+                </div>
+            </div>
+
+            <div class="tip">
+                <span class="tip-number">03</span>
+                <div>
+                    <h3>Think Before Clicking</h3>
+                    <p>Check links and sender details before opening
+                    suspicious emails or messages.</p>
+                </div>
+            </div>
+
+            <div class="tip">
+                <span class="tip-number">04</span>
+                <div>
+                    <h3>Keep Software Updated</h3>
+                    <p>Install security updates to fix weaknesses
+                    in your computer and applications.</p>
+                </div>
+            </div>
+
+            <div class="tip">
+                <span class="tip-number">05</span>
+                <div>
+                    <h3>Protect Your Personal Information</h3>
+                    <p>Avoid sharing private information publicly
+                    and review your social media privacy settings.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="quiz" class="section quiz-section">
+        <p class="section-label">TEST YOUR KNOWLEDGE</p>
+        <h2>Cyber Safety Quiz</h2>
+        <p class="section-description">
+            Check your cyber security awareness with this quick quiz.
+        </p>
+
+        <div class="quiz-box">
+            <h3 id="question">What should you do with a suspicious email link?</h3>
+
+            <div class="quiz-options">
+                <button class="quiz-option" data-answer="0">
+                    A. Click it immediately
+                </button>
+
+                <button class="quiz-option" data-answer="1">
+                    B. Verify the sender and link first
+                </button>
+
+                <button class="quiz-option" data-answer="0">
+                    C. Share it with everyone
+                </button>
+            </div>
+
+            <p id="quizMessage">Choose an answer to continue.</p>
+            <button id="nextButton" class="main-button" disabled>
+                Next Question →
+            </button>
+
+            <p id="quizScore"></p>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+        <p class="section-label">LEARN AND STAY SAFE</p>
+        <h2>Make Cyber Safety a Habit</h2>
+
+        <p class="section-description">
+            Every click matters. Stay informed, protect your accounts
+            and help others use the internet safely.
+        </p>
+
+        <button id="contactButton" class="main-button">
+            Get a Safety Message
+        </button>
+
+        <p id="contactMessage"></p>
+    </section>
+
+    <footer>
+        <p>CyberSafe | Cyber Safety Awareness Website</p>
+        <p>CS181L | Application of ICT | BS Cyber Security</p>
+        <p>Created as a student website project.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
